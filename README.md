@@ -79,4 +79,4 @@ This project was built to practice and improve front-end development skills, inc
 **Nora Mohamed Ibrahim**
 
 - GitHub: [Nora-Elsharkawy](https://github.com/Nora-Elsharkawy)
-- LinkedIn: [Nora-Elsharkawy](https://www.linkedin.com/in/nora-elsharkawy/)
+- LinkedIn: [Nora Elsharkawy](https://www.linkedin.com/in/nora-elsharkawy/)
