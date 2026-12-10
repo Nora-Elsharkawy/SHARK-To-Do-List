@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To Do List</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="m-0 box-border bg-[#f7f8fc] font-['Poppins'] text-[#252525]">
+    <div class="dashboard flex min-h-screen h-screen max-[900px]:h-auto">
+      <aside
+        class="sidebar flex w-[250px] shrink-0 flex-col bg-white px-5 py-[30px] max-[1200px]:w-[215px] max-[900px]:w-[75px] max-[900px]:items-center max-[900px]:px-3 max-[900px]:py-[25px] max-[600px]:w-[58px] max-[600px]:px-[7px] max-[600px]:py-5 max-[380px]:w-[50px] max-[380px]:px-1">
+        <div
+          class="logo mb-[60px] flex items-center gap-3 text-[#6db4dd] max-[900px]:mb-[45px] max-[900px]:justify-center"
+        >
+          <i class="fa-solid fa-layer-group text-xl"></i>
+          <h2 class="text-2xl font-light tracking-[2px] max-[900px]:hidden">
+            SHARK
+          </h2>
+        </div>
+        <div class="navbar">
+          <ul class="list-none space-y-[5px] p-0">
+            <li
+              class="active mb-[5px] flex cursor-pointer items-center gap-[15px] rounded-lg px-3 py-3 transition duration-300 max-[900px]:h-12 max-[900px]:w-12 max-[900px]:justify-center max-[900px]:p-0 max-[600px]:h-[42px] max-[600px]:w-[42px]"
+            >
+              <i
+                class="fa-solid fa-square-plus text-lg text-[#858585] hover:text-[#252525]"
+              ></i>
+              <a
+                href="#"
+                class="text-sm text-[#858585] hover:text-[#252525] no-underline max-[900px]:hidden"
+                >Add New</a
+              >
+            </li>
+            <li
+              class="mb-[5px] flex cursor-pointer items-center gap-[15px] rounded-lg px-3 py-3 transition duration-300 max-[900px]:h-12 max-[900px]:w-12 max-[900px]:justify-center max-[900px]:p-0 max-[600px]:h-[42px] max-[600px]:w-[42px]"
+            >
+              <i
+                class="fa-solid fa-calendar-days text-lg text-[#858585] hover:text-[#252525]"
+              ></i>
+              <a
+                href="#"
+                class="text-sm text-[#858585] hover:text-[#252525] no-underline max-[900px]:hidden"
+                >Calendar</a
+              >
+            </li>
+            <li
+              class="mb-[5px] flex cursor-pointer items-center gap-[15px] rounded-lg px-3 py-3 transition duration-300 max-[900px]:h-12 max-[900px]:w-12 max-[900px]:justify-center max-[900px]:p-0 max-[600px]:h-[42px] max-[600px]:w-[42px]"
+            >
+              <i
+                class="fa-solid fa-star text-lg text-[#858585] hover:text-[#252525]"
+              ></i>
+              <a
+                href="#"
+                class="text-sm text-[#858585] hover:text-[#252525] no-underline max-[900px]:hidden"
+                >Important</a
+              >
+            </li>
+            <li
+              class="mb-[5px] flex cursor-pointer items-center gap-[15px] rounded-lg px-3 py-3 transition duration-300 max-[900px]:h-12 max-[900px]:w-12 max-[900px]:justify-center max-[900px]:p-0 max-[600px]:h-[42px] max-[600px]:w-[42px]"
+            >
+              <i
+                class="fa-solid fa-trash text-lg text-[#858585] hover:text-[#252525]"
+              ></i>
+              <a
+                href="#"
+                class="text-sm text-[#858585] hover:text-[#252525] no-underline max-[900px]:hidden"
+                >Trash</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="sidebar-bottom mt-auto w-full max-[900px]:hidden">
+          <div
+            class="pro rounded-[13px] bg-[#f8f5f2] px-[14px] py-5 text-center"
+          >
+            <p class="mb-[10px] text-[10px] text-[#858585]">
+              Keep your tasks organized and make every day count.
+            </p>
+            <div
+              class="mx-auto mb-3 flex h-[45px] w-[45px] items-center justify-center rounded-full bg-[#eaeaea]"
+            >
+              <i class="fa-solid fa-rocket text-[#252525]"></i>
+            </div>
+            <a
+              href="#"
+              class="rounded-[7px] bg-[#252525] px-2 py-1 text-[11px] font-light text-white no-underline"
+              >Upgrade Pro</a
+            >
+          </div>
+          <p class="help mt-[22px] px-[5px] py-2 text-[11px] text-[#858585]">
+            <i class="fa-regular fa-circle-question"></i> Help & Support
+          </p>
+        </div>
+      </aside>
+
+      <main
+        class="main-content min-w-0 flex-1 px-[25px] py-[30px] max-[1200px]:px-6 max-[900px]:px-5 max-[900px]:py-6 max-[600px]:px-[14px] max-[600px]:py-[15px] max-[380px]:px-[10px]"
+      >
+        <header
+          class="headbar mb-10 flex items-center justify-between gap-[25px] max-[600px]:mb-[25px] max-[600px]:flex-wrap max-[600px]:gap-3"
+        >
+          <h1 class="text-[27px] font-semibold max-[600px]:text-[22px]">
+            MY TASKS
+          </h1>
+
+          <div
+            class="search-box flex h-10 w-[220px] items-center gap-[10px] rounded-lg border border-[#e5e5e5] bg-white px-[13px] text-[#a0a0a0] max-[900px]:w-[180px] max-[600px]:order-3 max-[600px]:h-9 max-[600px]:w-full"
+          >
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search"
+              class="w-full min-w-0 border-0 bg-transparent text-xs outline-none"
+            />
+          </div>
+
+          <div class="profile flex items-center gap-[10px]">
+            <div
+              class="profile-icon flex items-center justify-center h-[45px] w-[45px] rounded-full bg-white max-[600px]:h-[38px] max-[600px]:w-[38px]"
+            >
+              <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="profile-info max-[600px]:hidden">
+              <h3 class="text-sm font-semibold">Nora</h3>
+              <p class="text-[11px] text-[#858585]">Personal Account</p>
+            </div>
+          </div>
+        </header>
+
+        <section class="content-section mb-[30px]">
+          <div
+            class="section-heading mb-5 flex items-center justify-between gap-[15px] max-[600px]:flex-col max-[600px]:items-start max-[600px]:gap-[10px]"
+          >
+            <div>
+              <h2 class="text-lg font-semibold max-[600px]:text-base">
+                Recent Folders
+              </h2>
+            </div>
+            <div
+              class="task-actions flex items-center gap-[15px] max-[900px]:flex-col max-[900px]:items-end max-[900px]:gap-2 max-[600px]:w-full max-[600px]:flex-row max-[600px]:flex-wrap max-[600px]:items-center max-[600px]:justify-between"
+            >
+              <div class="filters flex gap-4 max-[600px]:gap-3">
+                <button
+                  class="selected border-b-2 border-[#b87855] py-[7px] text-[10px] text-[#252525] max-[600px]:text-[9px]"
+                >
+                  All
+                </button>
+                <button
+                  class="relative py-[7px] text-[10px] text-[#858585] transition-colors duration-300 hover:text-[#252525] max-[600px]:text-[9px] after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#b87855] after:transition-transform after:duration-300 hover:after:scale-x-100"
+                >
+                  Today
+                </button>
+                <button
+                  class="relative py-[7px] text-[10px] text-[#858585] transition-colors duration-300 hover:text-[#252525] max-[600px]:text-[9px] after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#b87855] after:transition-transform after:duration-300 hover:after:scale-x-100"
+                >
+                  This Week
+                </button>
+                <button
+                  class="relative py-[7px] text-[10px] text-[#858585] transition-colors duration-300 hover:text-[#252525] max-[600px]:text-[9px] after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#b87855] after:transition-transform after:duration-300 hover:after:scale-x-100"
+                >
+                  This Month
+                </button>
+              </div>
+              <button
+                class="text-btn rounded-[7px] bg-[#f8ede6] px-[13px] py-[9px] text-[10px] text-[#b87855] max-[600px]:px-[10px] max-[600px]:py-2 max-[600px]:text-[9px]"
+              >
+                <i class="fa-solid fa-plus"></i> New folder
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="folders-grid grid grid-cols-4 gap-[15px] max-[1200px]:grid-cols-2 max-[600px]:grid-cols-1 max-[600px]:gap-[10px]"
+          >
+            <article
+              class="folder-card folder-blue min-h-[125px] cursor-pointer rounded-xl bg-[#dff1ff] p-[17px] transition duration-300 hover:-translate-y-1"
+            >
+              <div class="mb-[13px] flex items-center justify-between">
+                <i class="fa-solid fa-folder text-[29px] text-[#8e8af0]"></i>
+                <i class="fa-solid fa-ellipsis"></i>
+              </div>
+              <h3 class="mb-1 text-[13px] font-semibold">University</h3>
+              <p class="text-[9px] text-[#777]">8 tasks · 3 completed</p>
+            </article>
+
+            <article
+              class="folder-card folder-pink min-h-[125px] cursor-pointer rounded-xl bg-[#ffd7d7] p-[17px] transition duration-300 hover:-translate-y-1"
+            >
+              <div class="mb-[13px] flex items-center justify-between">
+                <i class="fa-solid fa-folder text-[29px] text-[#bd7958]"></i>
+                <i class="fa-solid fa-ellipsis"></i>
+              </div>
+              <h3 class="mb-1 text-[13px] font-semibold">Personal</h3>
+              <p class="text-[9px] text-[#777]">6 tasks · 2 completed</p>
+            </article>
+
+            <article
+              class="folder-card folder-cream min-h-[125px] cursor-pointer rounded-xl bg-[#fffced] p-[17px] transition duration-300 hover:-translate-y-1"
+            >
+              <div class="mb-[13px] flex items-center justify-between">
+                <i class="fa-solid fa-folder text-[29px] text-[#d8d66b]"></i>
+                <i class="fa-solid fa-ellipsis"></i>
+              </div>
+              <h3 class="mb-1 text-[13px] font-semibold">Work & Projects</h3>
+              <p class="text-[9px] text-[#777]">10 tasks · 7 completed</p>
+            </article>
+
+            <button
+              class="new-card flex min-h-[125px] flex-col items-center justify-center gap-[10px] rounded-xl border border-dashed border-[#bdbdbd] bg-transparent text-[10px] text-[#252525] transition hover:border-[#b87855] hover:bg-white hover:text-[#b87855] max-[600px]:min-h-[75px] max-[600px]:flex-row"
+            >
+              <i class="fa-solid fa-folder-plus text-lg"></i>Create folder
+            </button>
+          </div>
+        </section>
+
+        <section class="content-section mb-[30px]">
+          <div
+            class="section-heading mb-5 flex items-center justify-between gap-[15px] max-[600px]:flex-col max-[600px]:items-start max-[600px]:gap-[10px]"
+          >
+            <div>
+              <h2 class="text-lg font-semibold max-[600px]:text-base">
+                My Tasks
+              </h2>
+            </div>
+            <div
+              class="task-actions flex items-center gap-[15px] max-[900px]:flex-col max-[900px]:items-end max-[900px]:gap-2 max-[600px]:w-full max-[600px]:flex-row max-[600px]:flex-wrap max-[600px]:items-center max-[600px]:justify-between"
+            >
+              <div class="filters flex gap-4 max-[600px]:gap-3">
+                <button
+                  class="selected border-b-2 border-[#b87855] py-[7px] text-[10px] text-[#252525] max-[600px]:text-[9px]"
+                >
+                  All
+                </button>
+                <button
+                  class="relative py-[7px] text-[10px] text-[#858585] transition-colors duration-300 hover:text-[#252525] max-[600px]:text-[9px] after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#b87855] after:transition-transform after:duration-300 hover:after:scale-x-100"
+                >
+                  Today
+                </button>
+                <button
+                  class="relative py-[7px] text-[10px] text-[#858585] transition-colors duration-300 hover:text-[#252525] max-[600px]:text-[9px] after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#b87855] after:transition-transform after:duration-300 hover:after:scale-x-100"
+                >
+                  This Week
+                </button>
+                <button
+                  class="relative py-[7px] text-[10px] text-[#858585] transition-colors duration-300 hover:text-[#252525] max-[600px]:text-[9px] after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#b87855] after:transition-transform after:duration-300 hover:after:scale-x-100"
+                >
+                  This Month
+                </button>
+              </div>
+              <button
+                class="add-btn rounded-[7px] bg-[#b87855] px-[14px] py-[10px] text-[10px] text-white transition hover:bg-[#a36646] max-[600px]:px-[10px] max-[600px]:py-2 max-[600px]:text-[9px]"
+              >
+                <i class="fa-solid fa-plus"></i> Add New Task
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="tasks-grid grid grid-cols-4 gap-[15px] max-[1200px]:grid-cols-2 max-[600px]:grid-cols-1 max-[600px]:gap-[10px]"
+          ></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
